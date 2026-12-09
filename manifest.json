@@ -1,0 +1,27 @@
+{
+  "id": "com.plm.ponytail-band",
+  "name": "Ponytail Band",
+  "version": "0.1.0",
+  "description": "ponytail 밴드 CSV 의 마지막 줄(비용, 토큰, agent 시간)을 floating 패널에 보여 줘요.",
+  "main": "dist/index.js",
+  "apiVersion": "1.0.0",
+  "permissions": {
+    "filesystem": true,
+    "catalog": [
+      "nimbalyst-database-read"
+    ]
+  },
+  "contributions": {
+    "panels": [
+      {
+        "id": "band",
+        "title": "Ponytail",
+        "icon": "monitoring",
+        "placement": "bottom",
+        "order": 80,
+        "tooltip": "ponytail 밴드: 현재 작업의 비용, 토큰, agent 시간",
+        "component": "BandPanel"
+      }
+    ]
+  }
+}
